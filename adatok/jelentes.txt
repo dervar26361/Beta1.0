@@ -1,7 +1,7 @@
-Dátum: 2026-11-23
-Bemenet: 3025 sor
-Beépíthető: 2790
-Kiszűrve – nincs készleten/nem rendelhető: 235
+Dátum: 2026-11-30
+Bemenet: 3270 sor
+Beépíthető: 3027
+Kiszűrve – nincs készleten/nem rendelhető: 243
 Kiszűrve – hibás vagy ár nélküli: 0
-Árváltozás az előző futáshoz képest: 0 termék
-Boltonként: {'PecaPlaza': 281, 'Fishing Outlet': 2240, 'Fishingland': 186, 'Megapeca': 83}
+Árváltozás az előző futáshoz képest: 356 termék
+Boltonként: {'PecaPlaza': 270, 'Fishing Outlet': 2496, 'Fishingland': 184, 'Megapeca': 77}
