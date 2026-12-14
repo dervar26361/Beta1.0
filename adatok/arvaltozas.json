@@ -1,2093 +1,549 @@
 {
- "datum": "2026-12-07",
+ "datum": "2026-12-14",
  "valtozasok": [
   {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/top-mix-m-49",
-   "regi": 44990.0,
-   "uj": 22990.0
+   "nev": "CARP EXPERT POWER METHOD FEEDER BOT",
+   "bolt": "PecaPlaza",
+   "valtozat": "Készlet: Raktáron; Hossz: 3,90 m; Tagok száma: 3+3; Dobósúly: 120 g; Szállítási méret: 136 cm",
+   "url": "https://pecaplaza.hu/termek/Botok-CARP-EXPERT-POWER-METHOD-FEEDER-BOT_22906.html",
+   "regi": 18590.0,
+   "uj": 17745.0
   },
   {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/carp-epxert-revolution-telefeeder-bot-360m-635111",
-   "regi": 22990.0,
-   "uj": 16790.0
+   "nev": "CARP EXPERT MAX2 FEEDER BOT",
+   "bolt": "PecaPlaza",
+   "valtozat": "Készlet: Raktáron; Hossz: 3,30 m; Tagok száma: 3+3; Dobósúly: 30-60 g; Szállítási méret: 116 cm; Súly: 260 g",
+   "url": "https://pecaplaza.hu/termek/Botok-CARP-EXPERT-MAX2-FEEDER-BOT_20251.html",
+   "regi": 16790.0,
+   "uj": 16345.0
   },
   {
-   "nev": "CARP EXPERT REVOLUTION TELEFEEDER BOT 3,60M",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=635111",
-   "regi": 22990.0,
-   "uj": 16790.0
+   "nev": "CARP EXPERT MAX2 FEEDER BOT",
+   "bolt": "PecaPlaza",
+   "valtozat": "Készlet: Raktáron; Hossz: 3,60 m; Tagok száma: 3+3; Dobósúly: 30-60 g; Szállítási méret: 126 cm; Súly: 285 g",
+   "url": "https://pecaplaza.hu/termek/Botok-CARP-EXPERT-MAX2-FEEDER-BOT_20251.html",
+   "regi": 19390.0,
+   "uj": 18645.0
   },
   {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/carp-epxert-revolution-telefeeder-bot-390m-635114",
-   "regi": 24990.0,
-   "uj": 18290.0
-  },
-  {
-   "nev": "CARP EPXERT REVOLUTION TELEFEEDER BOT 3,90M",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=635114",
-   "regi": 24990.0,
-   "uj": 18290.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/bot-carp-expert-black-shadow-feeder-390m-im8-33-60-120g-25900",
-   "regi": 21990.0,
-   "uj": 15490.0
-  },
-  {
-   "nev": "BOT CARP EXPERT BLACK SHADOW FEEDER 3,90M IM8 3+3 60-120G",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=25900",
-   "regi": 21990.0,
-   "uj": 15490.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/bot-carp-expert-dynamic-feeder-360m-100-150g-234240",
-   "regi": 22990.0,
-   "uj": 16490.0
-  },
-  {
-   "nev": "BOT CARP EXPERT DYNAMIC FEEDER 3,60M 100-150G",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=234240",
-   "regi": 22990.0,
-   "uj": 16490.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/bot-carp-expert-dynamic-feeder-390m-100-150g-234243",
-   "regi": 24990.0,
-   "uj": 15990.0
-  },
-  {
-   "nev": "BOT CARP EXPERT DYNAMIC FEEDER 3,90M 100-150G",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=234243",
-   "regi": 24990.0,
-   "uj": 15990.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/carp-expert-method-feeder-pink-bot-360-m-100-150g-25951",
-   "regi": 24490.0,
-   "uj": 17890.0
-  },
-  {
-   "nev": "CARP EXPERT METHOD FEEDER PINK BOT 3,60 M 100-150G",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=25951",
-   "regi": 24490.0,
-   "uj": 17890.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/cxp-advancer-picker-bot-27m-980243",
-   "regi": 24990.0,
-   "uj": 18790.0
-  },
-  {
-   "nev": "CXP ADVANCER PICKER BOT 2.7M",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=980243",
-   "regi": 24990.0,
-   "uj": 18790.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/cxp-advancer-picker-bot-3m-980246",
-   "regi": 25990.0,
-   "uj": 19490.0
-  },
-  {
-   "nev": "CXP ADVANCER PICKER BOT 3M",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=980246",
-   "regi": 25990.0,
-   "uj": 19490.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/carp-expert-max2-feeder-light-bot-33m-65997",
-   "regi": 27990.0,
-   "uj": 16790.0
-  },
-  {
-   "nev": "CARP EXPERT MAX2 FEEDER LIGHT BOT 3.3M",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=65997",
-   "regi": 27990.0,
-   "uj": 16790.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/carp-expert-max2-feeder-light-bot-36m-66000",
-   "regi": 28490.0,
-   "uj": 19390.0
-  },
-  {
-   "nev": "CARP EXPERT MAX2 FEEDER LIGHT BOT 3.6M",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=66000",
-   "regi": 28490.0,
-   "uj": 19390.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/carp-expert-max2-feeder-medium-bot-36m-66003",
-   "regi": 29990.0,
-   "uj": 23490.0
-  },
-  {
-   "nev": "CARP EXPERT MAX2 FEEDER MEDIUM BOT 3.6M",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=66003",
-   "regi": 29990.0,
-   "uj": 23490.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/carp-expert-max2-feeder-medium-bot-39m-66006",
-   "regi": 31990.0,
-   "uj": 21290.0
-  },
-  {
-   "nev": "CARP EXPERT MAX2 FEEDER MEDIUM BOT 3.9M",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=66006",
-   "regi": 31990.0,
-   "uj": 21290.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/carp-expert-max2-feeder-strong-bot-42m-66015",
-   "regi": 34990.0,
-   "uj": 20690.0
-  },
-  {
-   "nev": "CARP EXPERT MAX2 FEEDER STRONG BOT 4.2M",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=66015",
-   "regi": 34990.0,
-   "uj": 20690.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/cxp-hard-river-feeder-heavy-180g-360m-251091",
-   "regi": 22490.0,
-   "uj": 16390.0
-  },
-  {
-   "nev": "CXP HARD RIVER FEEDER HEAVY 180G 3.60M",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=251091",
-   "regi": 22490.0,
-   "uj": 16390.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/cxp-hard-river-feeder-heavy-180g-390m-251094",
-   "regi": 23990.0,
-   "uj": 17490.0
-  },
-  {
-   "nev": "CXP HARD RIVER FEEDER HEAVY 180G 3.90M",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=251094",
-   "regi": 23990.0,
-   "uj": 17490.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/cxp-power-method-feeder-heavy-120g-360m-550675",
-   "regi": 25990.0,
-   "uj": 17490.0
-  },
-  {
-   "nev": "CXP POWER METHOD FEEDER HEAVY 120G 3,60M",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=550675",
-   "regi": 25990.0,
-   "uj": 17490.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/cxp-power-method-feeder-heavy-120g-390m-550678",
-   "regi": 27490.0,
-   "uj": 18590.0
-  },
-  {
-   "nev": "CXP POWER METHOD FEEDER HEAVY 120G 3,90M",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=550678",
-   "regi": 27490.0,
-   "uj": 18590.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/cxp-fine-method-feeder-90g-300m-251103",
+   "nev": "CARP EXPERT MAX2 FEEDER BOT",
+   "bolt": "PecaPlaza",
+   "valtozat": "Készlet: Raktáron; Hossz: 3,60 m; Tagok száma: 3+3; Dobósúly: 60-100 g; Szállítási méret: 126 cm; Súly: 288 g",
+   "url": "https://pecaplaza.hu/termek/Botok-CARP-EXPERT-MAX2-FEEDER-BOT_20251.html",
    "regi": 23490.0,
-   "uj": 17190.0
+   "uj": 22195.0
   },
   {
-   "nev": "CXP FINE METHOD FEEDER 90G 3.00M",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=251103",
-   "regi": 23490.0,
-   "uj": 17190.0
+   "nev": "CARP EXPERT MAX2 FEEDER BOT",
+   "bolt": "PecaPlaza",
+   "valtozat": "Készlet: Raktáron; Hossz: 4,20 m; Tagok száma: 3+3; Dobósúly: 100-150 g; Szállítási méret: 146 cm; Súly: 460 g",
+   "url": "https://pecaplaza.hu/termek/Botok-CARP-EXPERT-MAX2-FEEDER-BOT_20251.html",
+   "regi": 20690.0,
+   "uj": 19795.0
   },
   {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/cxp-fine-method-feeder-90g-330m-251106",
-   "regi": 24490.0,
-   "uj": 17890.0
+   "nev": "CARP EXPERT DYNAMIC FEEDER BOT",
+   "bolt": "PecaPlaza",
+   "valtozat": "Készlet: Raktáron; Hossz: 3,90 m; Tagok száma: 3+3; Dobósúly: 100-150 g; Szállítási méret: 137 cm; Súly: 280 g",
+   "url": "https://pecaplaza.hu/termek/Botok-CARP-EXPERT-DYNAMIC-FEEDER-BOT_22476.html",
+   "regi": 15990.0,
+   "uj": 15445.0
   },
   {
-   "nev": "CXP FINE METHOD FEEDER 90G 3.30M",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=251106",
-   "regi": 24490.0,
-   "uj": 17890.0
+   "nev": "CARP EXPERT HARD RIVER FEEDER BOT",
+   "bolt": "PecaPlaza",
+   "valtozat": "Készlet: Raktáron; Hossz: 3,90 m; Tagok száma: 3+3; Dobósúly: 180 g; Szállítási méret: 136 cm; Súly: 338 g",
+   "url": "https://pecaplaza.hu/termek/Botok-CARP-EXPERT-HARD-RIVER-FEEDER-BOT_22941.html",
+   "regi": 17490.0,
+   "uj": 16695.0
   },
   {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/cxp-fine-method-feeder-90g-360m-251109",
-   "regi": 25490.0,
-   "uj": 18590.0
+   "nev": "CARP EXPERT FINE METHOD FEEDER BOT",
+   "bolt": "PecaPlaza",
+   "valtozat": "Készlet: Raktáron; Hossz: 3,00 m; Tagok száma: 3+3; Dobósúly: 90 g; Szállítási méret: 106 cm; Súly: 210 g",
+   "url": "https://pecaplaza.hu/termek/Botok-CARP-EXPERT-FINE-METHOD-FEEDER-BOT_22942.html",
+   "regi": 17190.0,
+   "uj": 16545.0
   },
   {
-   "nev": "CXP FINE METHOD FEEDER 90G 3.60M",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=251109",
-   "regi": 25490.0,
-   "uj": 18590.0
+   "nev": "CARP EXPERT FINE METHOD FEEDER BOT",
+   "bolt": "PecaPlaza",
+   "valtozat": "Készlet: Raktáron; Hossz: 3,60 m; Tagok száma: 3+3; Dobósúly: 90 g; Szállítási méret: 126 cm; Súly: 256 g",
+   "url": "https://pecaplaza.hu/termek/Botok-CARP-EXPERT-FINE-METHOD-FEEDER-BOT_22942.html",
+   "regi": 18590.0,
+   "uj": 17745.0
   },
   {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/cxp-fine-method-feeder-90g-390m-251112",
-   "regi": 26490.0,
-   "uj": 19390.0
+   "nev": "CARP EXPERT FINE METHOD FEEDER BOT",
+   "bolt": "PecaPlaza",
+   "valtozat": "Készlet: Raktáron; Hossz: 3,90 m; Tagok száma: 3+3; Dobósúly: 90 g; Szállítási méret: 136 cm; Súly: 282 g",
+   "url": "https://pecaplaza.hu/termek/Botok-CARP-EXPERT-FINE-METHOD-FEEDER-BOT_22942.html",
+   "regi": 19390.0,
+   "uj": 18145.0
   },
   {
-   "nev": "CXP FINE METHOD FEEDER 90G 3.90M",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=251112",
-   "regi": 26490.0,
-   "uj": 19390.0
+   "nev": "NYTRO ARYZON CONTINENTAL FEEDER BOT",
+   "bolt": "PecaPlaza",
+   "valtozat": "Készlet: Raktáron; Hossz: 4,00 m; Tagok száma: 3+2; Dobósúly: 160 g; Szállítási méret: 139 cm; Súly: 342 g",
+   "url": "https://pecaplaza.hu/termek/Botok-NYTRO-ARYZON-CONTINENTAL-FEEDER-BOT_21009.html",
+   "regi": 35390.0,
+   "uj": 33145.0
   },
   {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/maver-evanon-feeder-13ft-120g-3sec-246778",
-   "regi": 115490.0,
-   "uj": 75090.0
+   "nev": "NYTRO STARKX BIG RIVER FEEDER BOT",
+   "bolt": "PecaPlaza",
+   "valtozat": "Készlet: Raktáron; Hossz: 3,3 m H; Tagok száma: 3+2; Dobósúly: 100 g; Szállítási méret: 115 cm; Súly: 189 g",
+   "url": "https://pecaplaza.hu/termek/Botok-NYTRO-STARKX-BIG-RIVER-FEEDER-BOT_21022.html",
+   "regi": 29290.0,
+   "uj": 27095.0
   },
   {
-   "nev": "MAVER EVANON FEEDER 13 FT 120G 3SEC.",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=246778",
-   "regi": 115490.0,
-   "uj": 75090.0
+   "nev": "NYTRO STARKX BIG RIVER FEEDER BOT",
+   "bolt": "PecaPlaza",
+   "valtozat": "Készlet: Raktáron; Hossz: 3,6 m H; Tagok száma: 3+2; Dobósúly: 100 g; Szállítási méret: 125 cm; Súly: 216 g",
+   "url": "https://pecaplaza.hu/termek/Botok-NYTRO-STARKX-BIG-RIVER-FEEDER-BOT_21022.html",
+   "regi": 32190.0,
+   "uj": 30045.0
+  },
+  {
+   "nev": "NYTRO STARKX BIG RIVER FEEDER BOT",
+   "bolt": "PecaPlaza",
+   "valtozat": "Készlet: Raktáron; Hossz: 3,9 m XH; Tagok száma: 3+2; Dobósúly: 150 g; Szállítási méret: 135 cm; Súly: 243 g",
+   "url": "https://pecaplaza.hu/termek/Botok-NYTRO-STARKX-BIG-RIVER-FEEDER-BOT_21022.html",
+   "regi": 31390.0,
+   "uj": 29145.0
+  },
+  {
+   "nev": "MAVER EVANON FEEDER BOT",
+   "bolt": "PecaPlaza",
+   "valtozat": "Készlet: Raktáron; Hossz: 3,90 m; Tagok száma: 3+4; Dobósúly: 120 g; Súly: 192 g",
+   "url": "https://pecaplaza.hu/termek/Botok-MAVER-EVANON-FEEDER-BOT_22228.html",
+   "regi": 75090.0,
+   "uj": 72540.0
+  },
+  {
+   "nev": "NYTRO MARVELIST FEEDER BOT",
+   "bolt": "PecaPlaza",
+   "valtozat": "Készlet: Raktáron; Hossz: 9 ft; Tagok száma: 2+3; Dobósúly: Carp 30 g",
+   "url": "https://pecaplaza.hu/termek/Botok-NYTRO-MARVELIST-FEEDER-BOT_22873.html",
+   "regi": 29990.0,
+   "uj": 27945.0
+  },
+  {
+   "nev": "NYTRO MARVELIST FEEDER BOT",
+   "bolt": "PecaPlaza",
+   "valtozat": "Készlet: Raktáron; Hossz: 11 ft; Tagok száma: 3+3; Dobósúly: Allround 40 g",
+   "url": "https://pecaplaza.hu/termek/Botok-NYTRO-MARVELIST-FEEDER-BOT_22873.html",
+   "regi": 43890.0,
+   "uj": 40895.0
+  },
+  {
+   "nev": "NYTRO MARVELIST FEEDER BOT",
+   "bolt": "PecaPlaza",
+   "valtozat": "Készlet: Raktáron; Hossz: 13 ft; Tagok száma: 3+3; Dobósúly: Allround 80 g",
+   "url": "https://pecaplaza.hu/termek/Botok-NYTRO-MARVELIST-FEEDER-BOT_22873.html",
+   "regi": 46390.0,
+   "uj": 43145.0
+  },
+  {
+   "nev": "NYTRO ARYZON DISTANCE FEEDER BOT",
+   "bolt": "PecaPlaza",
+   "valtozat": "Készlet: Raktáron; Hossz: 13 ft; Tagok száma: 3+2; Dobósúly: 200 g",
+   "url": "https://pecaplaza.hu/termek/Botok-NYTRO-ARYZON-DISTANCE-FEEDER-BOT_22887.html",
+   "regi": 34190.0,
+   "uj": 32045.0
+  },
+  {
+   "nev": "NYTRO MARVELIST POWER FEEDER BOT",
+   "bolt": "PecaPlaza",
+   "valtozat": "Készlet: Raktáron; Hossz: 3,60 m; Tagok száma: 3+3; Dobósúly: 130 g; Szállítási méret: 126 cm; Súly: 239 GR",
+   "url": "https://pecaplaza.hu/termek/Botok-NYTRO-MARVELIST-POWER-FEEDER-BOT_23748.html",
+   "regi": 48890.0,
+   "uj": 44395.0
+  },
+  {
+   "nev": "NYTRO MARVELIST POWER FEEDER BOT",
+   "bolt": "PecaPlaza",
+   "valtozat": "Készlet: Raktáron; Hossz: 3,90 m; Tagok száma: 3+3; Dobósúly: 100 g; Szállítási méret: 136 cm; Súly: 247 GR",
+   "url": "https://pecaplaza.hu/termek/Botok-NYTRO-MARVELIST-POWER-FEEDER-BOT_23748.html",
+   "regi": 46390.0,
+   "uj": 42145.0
+  },
+  {
+   "nev": "NYTRO ARYZON DISTANCE POWER FEEDER BOT",
+   "bolt": "PecaPlaza",
+   "valtozat": "Készlet: Raktáron; Hossz: 3,80 m; Tagok száma: 3+2; Dobósúly: 100 g",
+   "url": "https://pecaplaza.hu/termek/Botok-NYTRO-ARYZON-DISTANCE-POWER-FEEDER-BOT_23820.html",
+   "regi": 31490.0,
+   "uj": 28695.0
+  },
+  {
+   "nev": "NYTRO IMPAX CONTINENTAL POWER FEEDER BOT",
+   "bolt": "PecaPlaza",
+   "valtozat": "Készlet: Raktáron; Hossz: 13 ft; Tagok száma: 3+2; Dobósúly: 150 g",
+   "url": "https://pecaplaza.hu/termek/Botok-NYTRO-IMPAX-CONTINENTAL-POWER-FEEDER-BOT_22880.html",
+   "regi": 24590.0,
+   "uj": 22745.0
+  },
+  {
+   "nev": "MUSTAD REVENGE FDR FEEDER BOT",
+   "bolt": "PecaPlaza",
+   "valtozat": "Készlet: Raktáron; Hossz: 274 cm; Tagok száma: 2; Dobósúly: 40-80 g",
+   "url": "https://pecaplaza.hu/termek/Botok-MUSTAD-REVENGE-FDR-FEEDER-BOT_23332.html",
+   "regi": 23590.0,
+   "uj": 22245.0
+  },
+  {
+   "nev": "HALDORÁDÓ PREDATOR GREEN CORE FD ORSÓ",
+   "bolt": "PecaPlaza",
+   "valtozat": "Készlet: Raktáron",
+   "url": "https://pecaplaza.hu/termek/Orsok-HALDORADO-PREDATOR-GREEN-CORE-FD-ORSO_26505.html",
+   "regi": 99990.0,
+   "uj": 89990.0
+  },
+  {
+   "nev": "KAMASAKI SUPER RUNNER ORSÓ",
+   "bolt": "PecaPlaza",
+   "valtozat": "Készlet: Raktáron; Méret: 50; Csapágy: 2; Fékrendszer: Elsőfék + Nyeletőfék; Áttétel: 5,2:1; Orsóház anyaga: Grafit; Orsódob: Grafit; Zsinórkapacitás: 0,40 mm / 120 m; Súly: 355 g",
+   "url": "https://pecaplaza.hu/termek/Orsok-KAMASAKI-SUPER-RUNNER-ORSO_12952.html",
+   "regi": 4990.0,
+   "uj": 4740.0
+  },
+  {
+   "nev": "BANAX KOÓS SI7000P CNC KAR",
+   "bolt": "PecaPlaza",
+   "valtozat": "Készlet: Raktáron; Méret: 7000; Áttétel: 4,7:1; Változat: Gun Smoke",
+   "url": "https://pecaplaza.hu/termek/Orsok-BANAX-KOOS-SI7000P-CNC-KAR_16111.html",
+   "regi": 6990.0,
+   "uj": 4190.0
+  },
+  {
+   "nev": "WIZARD ZANDER SPIN ORSÓ",
+   "bolt": "PecaPlaza",
+   "valtozat": "Készlet: Raktáron; Méret: 3000; Csapágy: 5+1; Fékrendszer: Elsőfék; Áttétel: 5,2:1; Orsóház anyaga: Grafit; Orsódob: Alumínium; Zsinórkapacitás: 0,18 mm / 240 m; Súly: 278 g",
+   "url": "https://pecaplaza.hu/termek/Orsok-WIZARD-ZANDER-SPIN-ORSO_23294.html",
+   "regi": 7490.0,
+   "uj": 6740.0
+  },
+  {
+   "nev": "WIZARD PREDATOR SPIN PERGETŐ ORSÓ",
+   "bolt": "PecaPlaza",
+   "valtozat": "Készlet: Raktáron; Méret: 4000; Csapágy: 7+1; Fékrendszer: Elsőfék; Áttétel: 5,7:1; Orsóház anyaga: Grafit; Orsódob: Alumínium; Zsinórkapacitás: 0,20 mm / 300 m; Súly: 270 g",
+   "url": "https://pecaplaza.hu/termek/Orsok-WIZARD-PREDATOR-SPIN-PERGETO-ORSO_23296.html",
+   "regi": 11590.0,
+   "uj": 11290.0
+  },
+  {
+   "nev": "WIZARD OMEGA SPIN ORSÓ",
+   "bolt": "PecaPlaza",
+   "valtozat": "Készlet: Raktáron; Méret: 5000; Csapágy: 5+1; Fékrendszer: Elsőfék; Áttétel: 5,2:1; Orsóház anyaga: Grafit; Orsódob: Alumínium; Zsinórkapacitás: 0,25 mm / 200 m; Súly: 297 g",
+   "url": "https://pecaplaza.hu/termek/Orsok-WIZARD-OMEGA-SPIN-ORSO_20532.html",
+   "regi": 9190.0,
+   "uj": 8740.0
+  },
+  {
+   "nev": "ORSÓ RYOBI OASYS TM",
+   "bolt": "PecaPlaza",
+   "valtozat": "Készlet: Raktáron; Méret: 3000; Csapágy: 4; Fékrendszer: Elsőfék; Áttétel: 5.0:1; Orsódob: Alumínium; Zsinórkapacitás: 0.285 mm - 170 m; Súly: 315 g",
+   "url": "https://pecaplaza.hu/termek/Orsok-ORSO-RYOBI-OASYS-TM_12288.html",
+   "regi": 13490.0,
+   "uj": 13240.0
+  },
+  {
+   "nev": "MAVER MVR FRONT DRAG ELSŐFÉKES ORSÓ",
+   "bolt": "PecaPlaza",
+   "valtozat": "Készlet: Raktáron; Méret: 1000; Csapágy: 5+1; Fékrendszer: Elsőfék; Áttétel: 5,2:1; Orsóház anyaga: Grafit; Orsódob: Alumínium; Zsinórkapacitás: 0,15 mm / 130 m",
+   "url": "https://pecaplaza.hu/termek/Orsok-MAVER-MVR-FRONT-DRAG-ELSOFEKES-ORSO_22329.html",
+   "regi": 24590.0,
+   "uj": 22745.0
+  },
+  {
+   "nev": "MAVER MVR FRONT DRAG ELSŐFÉKES ORSÓ",
+   "bolt": "PecaPlaza",
+   "valtozat": "Készlet: Raktáron; Méret: 4000; Csapágy: 5+1; Fékrendszer: Elsőfék; Áttétel: 5,2:1; Orsóház anyaga: Grafit; Orsódob: Grafit; Zsinórkapacitás: 0,20 mm / 250 m",
+   "url": "https://pecaplaza.hu/termek/Orsok-MAVER-MVR-FRONT-DRAG-ELSOFEKES-ORSO_22329.html",
+   "regi": 30790.0,
+   "uj": 28345.0
+  },
+  {
+   "nev": "KAMASAKI UNI 3000 ORSÓ MONOFIL ZSINÓRRAL",
+   "bolt": "PecaPlaza",
+   "valtozat": "Készlet: Raktáron; Méret: 3000; Fékrendszer: Elsőfék; Áttétel: 5,2:1; Orsóház anyaga: Grafit; Orsódob: Monofil zsinórral töltve; Zsinórkapacitás: 0,25 mm / 200 m",
+   "url": "https://pecaplaza.hu/termek/Orsok-KAMASAKI-UNI-3000-ORSO-MONOFIL-ZSINORRAL_24262.html",
+   "regi": 2990.0,
+   "uj": 2690.0
+  },
+  {
+   "nev": "MAVER MV-R CSX ORSÓ",
+   "bolt": "PecaPlaza",
+   "valtozat": "Készlet: Raktáron; Méret: 4000; Csapágy: 5+1; Fékrendszer: Elsőfék; Áttétel: 5,2:1; Orsóház anyaga: Grafit; Orsódob: Alumínium",
+   "url": "https://pecaplaza.hu/termek/Orsok-MAVER-MV-R-CSX-ORSO_22381.html",
+   "regi": 25390.0,
+   "uj": 23145.0
+  },
+  {
+   "nev": "NYTRO MK2 ORSÓ PÓTDOB",
+   "bolt": "PecaPlaza",
+   "valtozat": "Készlet: Raktáron; Méret: 3000; Zsinórkapacitás: 115m/0.20mm",
+   "url": "https://pecaplaza.hu/termek/Orsok-NYTRO-MK2-ORSO-POTDOB_22927.html",
+   "regi": 3590.0,
+   "uj": 3190.0
+  },
+  {
+   "nev": "RYOBI RANMI ULTIMATE WARRIOR SG ORSÓ",
+   "bolt": "PecaPlaza",
+   "valtozat": "Készlet: Raktáron; Méret: 1000; Csapágy: 5; Fékrendszer: Elsőfék; Áttétel: 5,1:1; Orsóház anyaga: Grafit; Orsódob: Alumínium; Zsinórkapacitás: 0,205 mm / 155 m; Súly: 246 g",
+   "url": "https://pecaplaza.hu/termek/Orsok-RYOBI-RANMI-ULTIMATE-WARRIOR-SG-ORSO_24226.html",
+   "regi": 11890.0,
+   "uj": 11190.0
+  },
+  {
+   "nev": "RYOBI RANMI ULTIMATE WARRIOR SG ORSÓ",
+   "bolt": "PecaPlaza",
+   "valtozat": "Készlet: Raktáron; Méret: 4000; Csapágy: 5; Fékrendszer: Elsőfék; Áttétel: 5,0:1; Orsóház anyaga: Grafit; Orsódob: Alumínium; Zsinórkapacitás: 0,285 mm / 220 m; Súly: 293 g",
+   "url": "https://pecaplaza.hu/termek/Orsok-RYOBI-RANMI-ULTIMATE-WARRIOR-SG-ORSO_24226.html",
+   "regi": 14990.0,
+   "uj": 14490.0
+  },
+  {
+   "nev": "MITCHELL REEL AVOCET R 4000 RD ORSÓ",
+   "bolt": "PecaPlaza",
+   "valtozat": "Készlet: Raktáron; Méret: 4000; Csapágy: 2+1; Fékrendszer: Hátsófék; Áttétel: 5,2:1; Orsóház anyaga: Grafit; Orsódob: Alumínium; Zsinórkapacitás: 0.25/265 mm/m; Súly: 299 g",
+   "url": "https://pecaplaza.hu/termek/Orsok-MITCHELL-REEL-AVOCET-R-4000-RD-ORSO_22830.html",
+   "regi": 16190.0,
+   "uj": 14545.0
+  },
+  {
+   "nev": "PROLOGIC FULCRUM XD 5000 FD ORSÓ PÓTDOB",
+   "bolt": "PecaPlaza",
+   "valtozat": "Készlet: Raktáron; Méret: 5000",
+   "url": "https://pecaplaza.hu/termek/Orsok-PROLOGIC-FULCRUM-XD-5000-FD-ORSO-POTDOB_21420.html",
+   "regi": 8390.0,
+   "uj": 7490.0
   },
   {
    "nev": "Kezdőlap",
    "bolt": "Fishing Outlet",
    "valtozat": null,
    "url": "https://www.fishingoutlet.hu/maver-m-953",
-   "regi": 87190.0,
-   "uj": 75090.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/maver-evanon-feeder-13ft-90g-3sec-246781",
-   "regi": 121790.0,
-   "uj": 79190.0
-  },
-  {
-   "nev": "MAVER EVANON FEEDER 13 FT 90G 3SEC.",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=246781",
-   "regi": 121790.0,
-   "uj": 79190.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/maver-levia-feeder-9ft-2sec-40g-227461",
-   "regi": 48290.0,
-   "uj": 27690.0
-  },
-  {
-   "nev": "MAVER LEVIA FEEDER 9 FT 2SEC. 40G",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=227461",
-   "regi": 48290.0,
-   "uj": 27690.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/maver-levia-feeder-10ft-2sec-50g-227464",
-   "regi": 50390.0,
-   "uj": 32790.0
-  },
-  {
-   "nev": "MAVER LEVIA FEEDER 10 FT 2SEC. 50G",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=227464",
-   "regi": 50390.0,
-   "uj": 32790.0
+   "regi": 75090.0,
+   "uj": 48390.0
   },
   {
    "nev": "Kezdőlap",
    "bolt": "Fishing Outlet",
    "valtozat": null,
    "url": "https://www.fishingoutlet.hu/team-feeder-m-2124",
+   "regi": 33990.0,
+   "uj": 9990.0
+  },
+  {
+   "nev": "NEVIS River Boat Feeder 300XXH 100-300g",
+   "bolt": "Fishingland",
+   "valtozat": null,
+   "url": "https://www.fishingland.hu/NEVIS-River-Boat-Feeder-3m-XXH-100-300g",
+   "regi": 20190.0,
+   "uj": 17990.0
+  },
+  {
+   "nev": "NEVIS Vanity Carp Feeder 300XH 50-180g",
+   "bolt": "Fishingland",
+   "valtozat": null,
+   "url": "https://www.fishingland.hu/NEVIS-Vanity-Carp-Feeder-300XH-50-180g",
+   "regi": 17790.0,
+   "uj": 17490.0
+  },
+  {
+   "nev": "NEVIS Syncro Feeder 360 50-100g FIX",
+   "bolt": "Fishingland",
+   "valtozat": null,
+   "url": "https://www.fishingland.hu/NEVIS-Syncro-Feeder-360-50-100g-FIX-Akcio",
    "regi": 9990.0,
-   "uj": 33990.0
+   "uj": 8990.0
   },
   {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
+   "nev": "NEVIS Vanity Carp Feeder 390XH 50-150g",
+   "bolt": "Fishingland",
    "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/delphin-symbol-feeder-2-3-resz-360cm140g-1028342",
-   "regi": 22732.0,
-   "uj": 22731.0
+   "url": "https://www.fishingland.hu/Vanity-Carp-Feeder-390XH-50-150g",
+   "regi": 19790.0,
+   "uj": 17990.0
   },
   {
-   "nev": "Delphin SYMBOL feeder 2 / 3 rész - 360cm/140g",
-   "bolt": "Fishing Outlet",
+   "nev": "NEVIS Vanity Carp Feeder 330M 30-90g",
+   "bolt": "Fishingland",
    "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=1028342",
-   "regi": 22732.0,
-   "uj": 22731.0
+   "url": "https://www.fishingland.hu/NEVIS-Vanity-Carp-Feeder-330M-30-90g",
+   "regi": 16590.0,
+   "uj": 15990.0
   },
   {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
+   "nev": "NEVIS Vanity Carp Feeder 360MH 40-100g",
+   "bolt": "Fishingland",
    "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/delphin-queen-feeder-3-spicc-330cm100g3-resz-1028519",
-   "regi": 26997.0,
-   "uj": 26996.0
+   "url": "https://www.fishingland.hu/NEVIS-Vanity-Carp-Feeder-360MH-40-100g",
+   "regi": 16890.0,
+   "uj": 14990.0
   },
   {
-   "nev": "Delphin QUEEN Feeder + 3 spicc - 330cm/100g/3 rész",
-   "bolt": "Fishing Outlet",
+   "nev": "NEVIS Vanity Carp Feeder270H 45-130g",
+   "bolt": "Fishingland",
    "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=1028519",
-   "regi": 26997.0,
-   "uj": 26996.0
+   "url": "https://www.fishingland.hu/NEVIS-Vanity-Carp-Feeder270H-45-130g",
+   "regi": 14890.0,
+   "uj": 12990.0
   },
   {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
+   "nev": "NEVIS Vanity Carp Feeder 360H 45-120g",
+   "bolt": "Fishingland",
    "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/delphin-rewir-picker-3-spicc-270cm60g2-rezs-82896",
-   "regi": 22732.0,
-   "uj": 22731.0
+   "url": "https://www.fishingland.hu/NEVIS-Vanity-Carp-Feeder-360H-45-120g",
+   "regi": 17590.0,
+   "uj": 15990.0
   },
   {
-   "nev": "Delphin REWIR Picker + 3 spicc - 270cm/60g/2 rész",
-   "bolt": "Fishing Outlet",
+   "nev": "NEVIS Vanity Carp Feeder 300H 50-140g",
+   "bolt": "Fishingland",
    "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=82896",
-   "regi": 22732.0,
-   "uj": 22731.0
+   "url": "https://www.fishingland.hu/NEVIS-Vanity-Carp-Feeder-300H-50-140g",
+   "regi": 16090.0,
+   "uj": 15990.0
   },
   {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
+   "nev": "NEVIS Vanity Carp Feeder 390H 45-130g",
+   "bolt": "Fishingland",
    "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/delphin-method-conxept-3-spicc-390cm60g-179863",
-   "regi": 31973.0,
-   "uj": 31972.0
+   "url": "https://www.fishingland.hu/NEVIS-Vanity-Carp-Feeder-390H-45-130g",
+   "regi": 18890.0,
+   "uj": 16990.0
   },
   {
-   "nev": "Delphin Method CONXEPT + 3 spicc - 390cm/60g",
-   "bolt": "Fishing Outlet",
+   "nev": "NEVIS Red Carp Feeder 390 60-150g",
+   "bolt": "Fishingland",
    "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=179863",
-   "regi": 31973.0,
-   "uj": 31972.0
+   "url": "https://www.fishingland.hu/NEVIS-Red-Carp-Feeder-390-60-150g",
+   "regi": 15890.0,
+   "uj": 8990.0
   },
   {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
+   "nev": "NEVIS Vanity Carp Picker 270 20-50g",
+   "bolt": "Fishingland",
    "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/botspicc-keszlet-delphin-method-conxept-3db-lmh-carbonglass-180858",
-   "regi": 8869.0,
-   "uj": 8868.0
+   "url": "https://www.fishingland.hu/NEVIS-Vanity-Carp-Picker-270-20-50g",
+   "regi": 14790.0,
+   "uj": 12990.0
   },
   {
-   "nev": "botspicc készlet Delphin Method CONXEPT / 3db - L+M+H CarbonGLASS",
-   "bolt": "Fishing Outlet",
+   "nev": "NEVIS Vanity Carp Feeder 420XH 50-180g",
+   "bolt": "Fishingland",
    "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=180858",
-   "regi": 8869.0,
-   "uj": 8868.0
+   "url": "https://www.fishingland.hu/NEVIS-Vanity-Carp-Feeder-420XH-50-180g",
+   "regi": 24390.0,
+   "uj": 17990.0
   },
   {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
+   "nev": "NEVIS Primus Carp Feeder 390 120g",
+   "bolt": "Fishingland",
    "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/delphin-magma-legend4ry-duo-355-395cm100g3resz-550440",
-   "regi": 31973.0,
-   "uj": 31972.0
+   "url": "https://www.fishingland.hu/NEVIS-Primus-Carp-Feeder-390-120g",
+   "regi": 15090.0,
+   "uj": 9990.0
   },
   {
-   "nev": "Delphin MAGMA LEGEND4RY Duo - 355-395cm/100g/3rész",
-   "bolt": "Fishing Outlet",
+   "nev": "NEVIS Vanity Carp Feeder 360XH 50-140g",
+   "bolt": "Fishingland",
    "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=550440",
-   "regi": 31973.0,
-   "uj": 31972.0
+   "url": "https://www.fishingland.hu/NEVIS-Vanity-Carp-Feeder-360XH-50-140g",
+   "regi": 18390.0,
+   "uj": 17490.0
   },
   {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
+   "nev": "NEVIS Method Carp Feeder 360XH 50-140g",
+   "bolt": "Fishingland",
    "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/delphin-magma-legend4ry-light-300cm90g3resz-550443",
-   "regi": 28063.0,
-   "uj": 28062.0
+   "url": "https://www.fishingland.hu/NEVIS-Method-Carp-Feeder-360XH-50-140g",
+   "regi": 23290.0,
+   "uj": 22990.0
   },
   {
-   "nev": "Delphin MAGMA LEGEND4RY LIGHT - 300cm/90g/3rész",
-   "bolt": "Fishing Outlet",
+   "nev": "NEVIS Vanity Carp Feeder 390XXH 80-220g",
+   "bolt": "Fishingland",
    "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=550443",
-   "regi": 28063.0,
-   "uj": 28062.0
+   "url": "https://www.fishingland.hu/NEVIS-Vanity-Carp-Feeder-390XXH-80-220g",
+   "regi": 23590.0,
+   "uj": 19990.0
   },
   {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
+   "nev": "NEVIS Primus Carp Feeder 390 140g",
+   "bolt": "Fishingland",
    "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/delphin-magma-legend4ry-heavy-360cm150g3resz-550455",
-   "regi": 31973.0,
-   "uj": 31972.0
+   "url": "https://www.fishingland.hu/Primus-Carp-Feeder-390-140g",
+   "regi": 16390.0,
+   "uj": 10990.0
   },
   {
-   "nev": "Delphin MAGMA LEGEND4RY HEAVY - 360cm/150g/3rész",
-   "bolt": "Fishing Outlet",
+   "nev": "NEVIS Phantom 6000",
+   "bolt": "Fishingland",
    "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=550455",
-   "regi": 31973.0,
-   "uj": 31972.0
+   "url": "https://www.fishingland.hu/NEVIS-Phantom-6000",
+   "regi": 14990.0,
+   "uj": 12990.0
   },
   {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
+   "nev": "NEVIS Phantom 7000",
+   "bolt": "Fishingland",
    "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/delphin-magma-legend4ry-method-360cm215g3resz-550506",
-   "regi": 33395.0,
-   "uj": 33394.0
-  },
-  {
-   "nev": "Delphin MAGMA LEGEND4RY Method - 360cm/215g/3rész",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=550506",
-   "regi": 33395.0,
-   "uj": 33394.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/delphin-aeris-feeder-345cm70g3-resz-246212",
-   "regi": 38371.0,
-   "uj": 38370.0
-  },
-  {
-   "nev": "Delphin AERIS Feeder - 345cm/70g/3 rész",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=246212",
-   "regi": 38371.0,
-   "uj": 38370.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/delphin-opium-inova-390cm80g3-resz-246224",
-   "regi": 42281.0,
-   "uj": 42280.0
-  },
-  {
-   "nev": "Delphin OPIUM INOVA - 390cm/80g/3 rész",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=246224",
-   "regi": 42281.0,
-   "uj": 42280.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/delphin-feedera-2-spicc-330cm100g3-resz-560008",
-   "regi": 20954.0,
-   "uj": 20953.0
-  },
-  {
-   "nev": "Delphin FEEDERA + 2 spicc - 330cm/100g/3 rész",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=560008",
-   "regi": 20954.0,
-   "uj": 20953.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/delphin-feedera-2-spicc-360cm100g3-resz-560011",
-   "regi": 21665.0,
-   "uj": 21664.0
-  },
-  {
-   "nev": "Delphin FEEDERA + 2 spicc - 360cm/100g/3 rész",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=560011",
-   "regi": 21665.0,
-   "uj": 21664.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/delphin-wasabi-feeder-nxt-300cm100g3-resz-560023",
-   "regi": 11357.0,
-   "uj": 11356.0
-  },
-  {
-   "nev": "Delphin WASABI Feeder NXT - 300cm/100g/3 rész",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=560023",
-   "regi": 11357.0,
-   "uj": 11356.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/delphin-magma-reaxe-30t-360cm150g3-resz-629815",
-   "regi": 42281.0,
-   "uj": 42280.0
-  },
-  {
-   "nev": "Delphin MAGMA REAXE 30T - 360cm/150g/3 rész",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=629815",
-   "regi": 42281.0,
-   "uj": 42280.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/spicc-keszlet-croxer-lmh-carbonglass-3ks-773362",
-   "regi": 8158.0,
-   "uj": 8157.0
-  },
-  {
-   "nev": "Spicc készlet CROXER - L+M+H/ CarbonGlass/ 3db",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=773362",
-   "regi": 8158.0,
-   "uj": 8157.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/spicc-croxer-light-narancs-carbonglass-1ks-773365",
-   "regi": 3182.0,
-   "uj": 3181.0
-  },
-  {
-   "nev": "Spicc CROXER - Light - narancs / CarbonGlass / 1db",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=773365",
-   "regi": 3182.0,
-   "uj": 3181.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/spicc-croxer-medium-zold-carbonglass-1ks-773368",
-   "regi": 3182.0,
-   "uj": 3181.0
-  },
-  {
-   "nev": "Spicc CROXER - Medium - zöld / CarbonGlass / 1db",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=773368",
-   "regi": 3182.0,
-   "uj": 3181.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/spicc-xtenz-light-narancs-carbon-1db-931051",
-   "regi": 5510.0,
-   "uj": 5509.0
-  },
-  {
-   "nev": "Spicc Xtenz - Light - narancs / Carbon / 1db",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=931051",
-   "regi": 5510.0,
-   "uj": 5509.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/spicc-xtenz-medium-zold-carbon-1db-931054",
-   "regi": 5510.0,
-   "uj": 5509.0
-  },
-  {
-   "nev": "Spicc Xtenz - Medium - zöld / Carbon / 1db",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=931054",
-   "regi": 5510.0,
-   "uj": 5509.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/delphin-xtenz-330-360cm100g3-resz-976932",
-   "regi": 37660.0,
-   "uj": 37659.0
-  },
-  {
-   "nev": "Delphin Xtenz - 330-360cm/100g/3 rész",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=976932",
-   "regi": 37660.0,
-   "uj": 37659.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/spicc-keszlet-xtenz-100g-lmh-carbon-3db-976944",
-   "regi": 14556.0,
-   "uj": 14555.0
-  },
-  {
-   "nev": "Spicc készlet Xtenz 100g - L+M+H/ Carbon/ 3db",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=976944",
-   "regi": 14556.0,
-   "uj": 14555.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/spicc-keszlet-xtenz-120g-lmh-carbon-3db-976956",
-   "regi": 14912.0,
-   "uj": 14911.0
-  },
-  {
-   "nev": "Spicc készlet Xtenz 120g - L+M+H/ Carbon/ 3db",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=976956",
-   "regi": 14912.0,
-   "uj": 14911.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/delphin-reaxe-feeder-light-330cm100g3-resz-984352",
-   "regi": 23087.0,
-   "uj": 23086.0
-  },
-  {
-   "nev": "Delphin REAXE Feeder - 330cm/100g/3 rész",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=984352",
-   "regi": 23087.0,
-   "uj": 23086.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/delphin-reaxe-feeder-medium-360cm120g3-resz-984355",
-   "regi": 24864.0,
-   "uj": 24863.0
-  },
-  {
-   "nev": "Delphin REAXE Feeder - 360cm/120g/3 rész",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=984355",
-   "regi": 24864.0,
-   "uj": 24863.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/delphin-reaxe-feeder-heavy-390cm150g3-resz-984358",
-   "regi": 26997.0,
-   "uj": 26996.0
-  },
-  {
-   "nev": "Delphin REAXE Feeder - 390cm/150g/3 rész",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=984358",
-   "regi": 26997.0,
-   "uj": 26996.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/spicc-delphin-reaxe-feeder-light-glasslight-narancs-984364",
-   "regi": 3022.0,
-   "uj": 3021.0
-  },
-  {
-   "nev": "Spicc Delphin REAXE Feeder LIGHT - Glass/Light - narancs",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=984364",
-   "regi": 3022.0,
-   "uj": 3021.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/spicc-delphin-reaxe-feeder-light-glassmedium-zold-984367",
-   "regi": 3022.0,
-   "uj": 3021.0
-  },
-  {
-   "nev": "Spicc Delphin REAXE Feeder LIGHT - Glass/Medium - zöld",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=984367",
-   "regi": 3022.0,
-   "uj": 3021.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/spicc-keszlet-reaxe-feeder-light-3db--984373",
-   "regi": 8158.0,
-   "uj": 8157.0
-  },
-  {
-   "nev": "spicc készlet Delphin REAXE Feeder LIGHT / 3 db",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=984373",
-   "regi": 8158.0,
-   "uj": 8157.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/spicc-delphin-reaxe-feeder-medium-glasslight-narancs-984376",
-   "regi": 3022.0,
-   "uj": 3021.0
-  },
-  {
-   "nev": "Spicc Delphin REAXE Feeder MEDIUM - Glass/Light - narancs",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=984376",
-   "regi": 3022.0,
-   "uj": 3021.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/spicc-delphin-reaxe-feeder-medium-glassmedium-zold-984379",
-   "regi": 3022.0,
-   "uj": 3021.0
-  },
-  {
-   "nev": "Spicc Delphin REAXE Feeder MEDIUM - Glass/Medium - zöld",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=984379",
-   "regi": 3022.0,
-   "uj": 3021.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/spicc-keszlet-delphin-reaxe-feeder-medium-3db--984385",
-   "regi": 8158.0,
-   "uj": 8157.0
-  },
-  {
-   "nev": "spicc készlet Delphin REAXE Feeder MEDIUM / 3 db",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=984385",
-   "regi": 8158.0,
-   "uj": 8157.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/spicc-delphin-reaxe-feeder-heavy-glassmedium-zold-984388",
-   "regi": 3022.0,
-   "uj": 3021.0
-  },
-  {
-   "nev": "Spicc Delphin REAXE Feeder HEAVY - Glass/Medium - zöld",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=984388",
-   "regi": 3022.0,
-   "uj": 3021.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/spicc-delphin-reaxe-feeder-heavy-glassheavy-feher-984391",
-   "regi": 3022.0,
-   "uj": 3021.0
-  },
-  {
-   "nev": "Spicc Delphin REAXE Feeder HEAVY - Glass/Heavy - fehér",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=984391",
-   "regi": 3022.0,
-   "uj": 3021.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/spicc-keszlet-delphin-reaxe-feeder-heavy-3db--984397",
-   "regi": 8158.0,
-   "uj": 8157.0
-  },
-  {
-   "nev": "spicc készlet Delphin REAXE Feeder HEAVY / 3 db",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=984397",
-   "regi": 8158.0,
-   "uj": 8157.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/spicc-delphin-reaxe-feeder-method-carbonglassmedium-zold-984400",
-   "regi": 3182.0,
-   "uj": 3181.0
-  },
-  {
-   "nev": "Spicc Delphin REAXE Feeder METHOD - CarbonGlass/Medium - zöld",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=984400",
-   "regi": 3182.0,
-   "uj": 3181.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/delphin-wasabi-feeder-nxt-270cm80g3-resz-984118",
-   "regi": 10291.0,
-   "uj": 10290.0
-  },
-  {
-   "nev": "Delphin WASABI Feeder NXT - 270cm/80g/3 rész",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=984118",
-   "regi": 10291.0,
-   "uj": 10290.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/delphin-legia-feeder-ii-3db-potspicc-szet-9828",
-   "regi": 8869.0,
-   "uj": 8868.0
-  },
-  {
-   "nev": "Delphin LEGIA Feeder II - 3db pótspicc szet - 80g",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=9828",
-   "regi": 8869.0,
-   "uj": 8868.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/delphin-legia-feeder-ii-3db-potspicc-szet-120g-64640",
-   "regi": 8869.0,
-   "uj": 8868.0
-  },
-  {
-   "nev": "Delphin LEGIA Feeder II - 3db pótspicc szet - 120g",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=64640",
-   "regi": 8869.0,
-   "uj": 8868.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/delphin-tipo-teljes-feeder-spicc-keszlet-20drb--1028699",
-   "regi": 66451.0,
-   "uj": 66450.0
-  },
-  {
-   "nev": "Delphin TIPO - teljes feeder spicc készlet 20drb",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=1028699",
-   "regi": 66451.0,
-   "uj": 66450.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/spicc-delphin-tipo-28-glasscarbon-sg-light-1028702",
-   "regi": 3182.0,
-   "uj": 3181.0
-  },
-  {
-   "nev": "Spicc Delphin TIPO 2.8 GlassCarbon SG - LIGHT",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=1028702",
-   "regi": 3182.0,
-   "uj": 3181.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/spicc-delphin-tipo-30-glasscarbon-sg-light-1028705",
-   "regi": 3182.0,
-   "uj": 3181.0
-  },
-  {
-   "nev": "Spicc Delphin TIPO 3.0 GlassCarbon SG - LIGHT",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=1028705",
-   "regi": 3182.0,
-   "uj": 3181.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/spicc-delphin-tipo-35-glasscarbon-sg-light-1028711",
-   "regi": 3182.0,
-   "uj": 3181.0
-  },
-  {
-   "nev": "Spicc Delphin TIPO 3.5 GlassCarbon SG - LIGHT",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=1028711",
-   "regi": 3182.0,
-   "uj": 3181.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/spicc-delphin-tipo-28-glasscarbon-sg-medium-1028714",
-   "regi": 3182.0,
-   "uj": 3181.0
-  },
-  {
-   "nev": "Spicc Delphin TIPO 2.8 GlassCarbon SG - MEDIUM",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=1028714",
-   "regi": 3182.0,
-   "uj": 3181.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/spicc-delphin-tipo-30-glasscarbon-sg-medium-1028717",
-   "regi": 3182.0,
-   "uj": 3181.0
-  },
-  {
-   "nev": "Spicc Delphin TIPO 3.0 GlassCarbon SG - MEDIUM",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=1028717",
-   "regi": 3182.0,
-   "uj": 3181.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/spicc-delphin-tipo-35-glasscarbon-bg-medium-1028723",
-   "regi": 3182.0,
-   "uj": 3181.0
-  },
-  {
-   "nev": "Spicc Delphin TIPO 3.5 GlassCarbon BG - MEDIUM",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=1028723",
-   "regi": 3182.0,
-   "uj": 3181.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/cxp-hard-river-feeder-extra-heavy-250g-360m-251097",
-   "regi": 24990.0,
-   "uj": 18290.0
-  },
-  {
-   "nev": "CXP HARD RIVER FEEDER EXTRA HEAVY 250G 3.60M",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=251097",
-   "regi": 24990.0,
-   "uj": 18290.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/cxp-hard-river-feeder-extra-heavy-250g-390m-251100",
-   "regi": 26490.0,
-   "uj": 19390.0
-  },
-  {
-   "nev": "CXP HARD RIVER FEEDER EXTRA HEAVY 250G 3.90M",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=251100",
-   "regi": 26490.0,
-   "uj": 19390.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/carp-expert-zoom-feeder-360-390m-90g-251115",
-   "regi": 28490.0,
-   "uj": 21390.0
-  },
-  {
-   "nev": "CARP EXPERT ZOOM FEEDER 3.60-3.90M 90G",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=251115",
-   "regi": 28490.0,
-   "uj": 21390.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/delphin-dimenzia-ls-400cm175g3-resz-231243",
-   "regi": 44058.0,
-   "uj": 44057.0
-  },
-  {
-   "nev": "Delphin DIMENZIA LS+ - 400cm/175g/3 rész",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=231243",
-   "regi": 44058.0,
-   "uj": 44057.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/delphin-dimenzia-ls-430cm175g3-resz-231246",
-   "regi": 46191.0,
-   "uj": 46190.0
-  },
-  {
-   "nev": "Delphin DIMENZIA LS+ - 430cm/175g/3 rész",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=231246",
-   "regi": 46191.0,
-   "uj": 46190.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/delphin-opium-inova-330cm80g3-resz-246218",
-   "regi": 38371.0,
-   "uj": 38370.0
-  },
-  {
-   "nev": "Delphin OPIUM INOVA - 330cm/80g/3 rész",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=246218",
-   "regi": 38371.0,
-   "uj": 38370.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/delphin-river-trophy-feeder-4db-spicc-szet-300320cm-174946",
-   "regi": 11002.0,
-   "uj": 11001.0
-  },
-  {
-   "nev": "Delphin RIVER Trophy Feeder - 4db spicc szet - 300/320cm",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=174946",
-   "regi": 11002.0,
-   "uj": 11001.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/the-one-lcx-pro-8000-orso-634652",
-   "regi": 44990.0,
-   "uj": 31590.0
-  },
-  {
-   "nev": "THE ONE LCX PRO 8000 ORSÓ",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=634652",
-   "regi": 44990.0,
-   "uj": 31590.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/maver-caster-reel-10000-227560",
-   "regi": 57790.0,
-   "uj": 35790.0
-  },
-  {
-   "nev": "MAVER CASTER REEL 10000",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=227560",
-   "regi": 57790.0,
-   "uj": 35790.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/maver-teflon-spool-caster-10000-771788",
-   "regi": 4790.0,
-   "uj": 2890.0
-  },
-  {
-   "nev": "MAVER TEFLON SPOOL CASTER 10000",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=771788",
-   "regi": 4790.0,
-   "uj": 2890.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/wizard-block-evo-orso-3000-629662",
-   "regi": 14800.0,
-   "uj": 9290.0
-  },
-  {
-   "nev": "WIZARD BLACK EVO ORSÓ 3000",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=629662",
-   "regi": 14800.0,
-   "uj": 9290.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/wizard-mxt-orso-2000-82467",
-   "regi": 25490.0,
-   "uj": 22690.0
-  },
-  {
-   "nev": "WIZARD MXT ORSÓ 2000",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=82467",
-   "regi": 25490.0,
-   "uj": 22690.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/wizard-mxt-orso-4000-82470",
-   "regi": 28490.0,
-   "uj": 23190.0
-  },
-  {
-   "nev": "WIZARD MXT ORSÓ 4000",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=82470",
-   "regi": 28490.0,
-   "uj": 23190.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/wizard-predator-spin-71cs-2000-568810",
+   "url": "https://www.fishingland.hu/NEVIS-Phantom-7000",
    "regi": 16990.0,
-   "uj": 9290.0
+   "uj": 14790.0
   },
   {
-   "nev": "WIZARD PREDATOR SPIN 7+1CS 2000",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=568810",
-   "regi": 16990.0,
-   "uj": 9290.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/wizard-predator-spin-71cs-3000-568813",
-   "regi": 17490.0,
-   "uj": 11390.0
-  },
-  {
-   "nev": "WIZARD PREDATOR SPIN 7+1CS 3000",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=568813",
-   "regi": 17490.0,
-   "uj": 11390.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/wizard-predator-spin-71cs-4000-568816",
-   "regi": 17990.0,
-   "uj": 11590.0
-  },
-  {
-   "nev": "WIZARD PREDATOR SPIN 7+1CS 4000",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=568816",
-   "regi": 17990.0,
-   "uj": 11590.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/delphin-elixir-2t-8603",
-   "regi": 7092.0,
-   "uj": 7091.0
-  },
-  {
-   "nev": "Delphin ELIXIR 2T - méret. 2000",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=8603",
-   "regi": 7092.0,
-   "uj": 7091.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/delphin-elixir-4t-8609",
-   "regi": 8158.0,
-   "uj": 8157.0
-  },
-  {
-   "nev": "Delphin ELIXIR 4T - méret. 4000",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=8609",
-   "regi": 8158.0,
-   "uj": 8157.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/delphin-ixtrek-3t-meret-3000-76589",
-   "regi": 17755.0,
-   "uj": 17754.0
-  },
-  {
-   "nev": "Delphin IXTREK 3T - méret. 3000",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=76589",
-   "regi": 17755.0,
-   "uj": 17754.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/delphin-ixcela-2t-al-body-meret-2000-1028510",
-   "regi": 21665.0,
-   "uj": 21664.0
-  },
-  {
-   "nev": "Delphin IXCELA 2T AL BODY - méret. 2000",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=1028510",
-   "regi": 21665.0,
-   "uj": 21664.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/delphin-ixcela-4t-al-body-meret-4000-1028516",
-   "regi": 22732.0,
-   "uj": 22731.0
-  },
-  {
-   "nev": "Delphin IXCELA 4T AL BODY - méret. 4000",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=1028516",
-   "regi": 22732.0,
-   "uj": 22731.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/karbon-alatet-delphin-ixtrek-ixcela-3x-8639",
-   "regi": 2311.0,
-   "uj": 2310.0
-  },
-  {
-   "nev": "Karbon alátét Delphin IXTREK / IXCELA 3x - 22mm",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=8639",
-   "regi": 2311.0,
-   "uj": 2310.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/delphin-carbonix-1t-meret-1000-107926",
-   "regi": 16689.0,
-   "uj": 16688.0
-  },
-  {
-   "nev": "Delphin CarbonIX 1T - méret. 1000",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=107926",
-   "regi": 16689.0,
-   "uj": 16688.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/fem-potdob-a-delphin-carbonix-1t-aluminium-107935",
-   "regi": 4959.0,
-   "uj": 4958.0
-  },
-  {
-   "nev": "Fém pótdob a Delphin CarbonIX 1T - aluminium",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=107935",
-   "regi": 4959.0,
-   "uj": 4958.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/fem-potdob-a-delphin-carbonix-2t-aluminium-107938",
-   "regi": 4959.0,
-   "uj": 4958.0
-  },
-  {
-   "nev": "Fém pótdob a Delphin CarbonIX 2T - aluminium",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=107938",
-   "regi": 4959.0,
-   "uj": 4958.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/fem-potdob-a-delphin-carbonix-3t-aluminium-107941",
-   "regi": 4959.0,
-   "uj": 4958.0
-  },
-  {
-   "nev": "Fém pótdob a Delphin CarbonIX 3T - aluminium",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=107941",
-   "regi": 4959.0,
-   "uj": 4958.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/delphin-sharx-6t-aluminium-107947",
-   "regi": 8158.0,
-   "uj": 8157.0
-  },
-  {
-   "nev": "Fém pótdob a Delphin SHARX 6T - aluminium",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=107947",
-   "regi": 8158.0,
-   "uj": 8157.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/delphin-elixir-5t-meret-5000-171812",
-   "regi": 8514.0,
-   "uj": 8513.0
-  },
-  {
-   "nev": "Delphin ELIXIR 5T - méret. 5000",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=171812",
-   "regi": 8514.0,
-   "uj": 8513.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/fem-potdob-a-delphin-sharx-3t-aluminium-152196",
-   "regi": 6932.0,
-   "uj": 6931.0
-  },
-  {
-   "nev": "Fém pótdob a Delphin SHARX 3T - aluminium",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=152196",
-   "regi": 6932.0,
-   "uj": 6931.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/fem-potdob-a-delphin-sharx-4t-aluminium-152199",
-   "regi": 6932.0,
-   "uj": 6931.0
-  },
-  {
-   "nev": "Fém pótdob a Delphin SHARX 4T - aluminium",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=152199",
-   "regi": 6932.0,
-   "uj": 6931.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/delphin-magix-5t-dp-meret-5000-183177",
-   "regi": 23087.0,
-   "uj": 23086.0
-  },
-  {
-   "nev": "Delphin MAGIX 5T DP - méret. 5000",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=183177",
-   "regi": 23087.0,
-   "uj": 23086.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/delphin-wrinx-5t-dp-meret-5000-629115",
-   "regi": 35883.0,
-   "uj": 35882.0
-  },
-  {
-   "nev": "Delphin WRINX 5T DP - méret. 5000",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=629115",
-   "regi": 35883.0,
-   "uj": 35882.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/fem-potdob-a-delphin-wrinx-5t-dp-aluminium-629118",
-   "regi": 8158.0,
-   "uj": 8157.0
-  },
-  {
-   "nev": "Fém pótdob a Delphin WRINX 5T DP - aluminium",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=629118",
-   "regi": 8158.0,
-   "uj": 8157.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/delphin-firex-4t-meret-4000-632808",
-   "regi": 12779.0,
-   "uj": 12778.0
-  },
-  {
-   "nev": "Delphin FireX 4T - méret. 4000",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=632808",
-   "regi": 12779.0,
-   "uj": 12778.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/delphin-lemon-2t-meret-2000-251557",
-   "regi": 8869.0,
-   "uj": 8868.0
-  },
-  {
-   "nev": "Delphin LEMON 2T - méret. 2000",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=251557",
-   "regi": 8869.0,
-   "uj": 8868.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/delphin-lemon-2t-meret-5000-251566",
-   "regi": 11002.0,
-   "uj": 11001.0
-  },
-  {
-   "nev": "Delphin LEMON 5T - méret. 5000",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=251566",
-   "regi": 11002.0,
-   "uj": 11001.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/delphin-venox-45t-sh-meret-4500-632835",
-   "regi": 16689.0,
-   "uj": 16688.0
-  },
-  {
-   "nev": "Delphin VENOX 4.5T SH - méret. 4500",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=632835",
-   "regi": 16689.0,
-   "uj": 16688.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/sekely-dob-delphin-venox-4t-sh-aluminium-632844",
-   "regi": 5510.0,
-   "uj": 5509.0
-  },
-  {
-   "nev": "Sekély dob Delphin VENOX 4T SH - aluminium",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=632844",
-   "regi": 5510.0,
-   "uj": 5509.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/delphin-technix-3t-dp-meret-3000-834187",
-   "regi": 17755.0,
-   "uj": 17754.0
-  },
-  {
-   "nev": "Delphin TECHNIX 3T DP - méret. 3000",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=834187",
-   "regi": 17755.0,
-   "uj": 17754.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/delphin-theox-5t-sh-meret5000-937446",
-   "regi": 17755.0,
-   "uj": 17754.0
-  },
-  {
-   "nev": "Delphin THEOX 5T SH - méret.5000",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=937446",
-   "regi": 17755.0,
-   "uj": 17754.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/mely-dob-delphin-irox-7t-dp-aluminium-938022",
-   "regi": 7092.0,
-   "uj": 7091.0
-  },
-  {
-   "nev": "Mély dob Delphin IROX 7T DP - aluminium",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=938022",
-   "regi": 7092.0,
-   "uj": 7091.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/delphin-mamut-pro-10t-dp-meret-10000-940376",
-   "regi": 24864.0,
-   "uj": 24863.0
-  },
-  {
-   "nev": "Delphin MAMUT PRO 10T DP - Méret 10000",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=940376",
-   "regi": 24864.0,
-   "uj": 24863.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/delphin-mamut-pro-12t-dp-meret-12000-940379",
-   "regi": 26997.0,
-   "uj": 26996.0
-  },
-  {
-   "nev": "Delphin MAMUT PRO 12T DP - Méret 12000",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=940379",
-   "regi": 26997.0,
-   "uj": 26996.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/delphin-redix-5t-sh-meret-5000-980129",
-   "regi": 15267.0,
-   "uj": 15266.0
-  },
-  {
-   "nev": "Delphin REDIX 5T SH - méret. 5000",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=980129",
-   "regi": 15267.0,
-   "uj": 15266.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/delphin-blacx-7t-dp-meret-7000-980132",
-   "regi": 17755.0,
-   "uj": 17754.0
-  },
-  {
-   "nev": "Delphin BLACX 7T DP - méret. 7000",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=980132",
-   "regi": 17755.0,
-   "uj": 17754.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/fem-potdob-a-delphin-redix-4t-sh-aluminium-980135",
-   "regi": 4604.0,
-   "uj": 4603.0
-  },
-  {
-   "nev": "Fém pótdob a Delphin REDIX 4T SH - aluminium",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=980135",
-   "regi": 4604.0,
-   "uj": 4603.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/fem-potdob-a-delphin-redix-5t-sh-aluminium-980138",
-   "regi": 4604.0,
-   "uj": 4603.0
-  },
-  {
-   "nev": "Fém pótdob a Delphin REDIX 5T SH - aluminium",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=980138",
-   "regi": 4604.0,
-   "uj": 4603.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/sekely-dob-delphin-blacx-7t-sh-aluminium-980141",
-   "regi": 4959.0,
-   "uj": 4958.0
-  },
-  {
-   "nev": "Sekély dob Delphin BLACX 7T SH - aluminium",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=980141",
-   "regi": 4959.0,
-   "uj": 4958.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/mely-dob-delphin-blacx-7t-dp-aluminium-980144",
-   "regi": 4959.0,
-   "uj": 4958.0
-  },
-  {
-   "nev": "Mély dob Delphin BLACX 7T DP - aluminium",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=980144",
-   "regi": 4959.0,
-   "uj": 4958.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/delphin-wormis-4t-sh-meret4000-1044665",
-   "regi": 19177.0,
-   "uj": 19176.0
-  },
-  {
-   "nev": "Delphin WORMIS 4T SH - méret.4000",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=1044665",
-   "regi": 19177.0,
-   "uj": 19176.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/fem-potdob-a-hornet-20-9963",
-   "regi": 3022.0,
-   "uj": 3021.0
-  },
-  {
-   "nev": "Fém pótdob a HORNET 20 - méret .20",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=9963",
-   "regi": 3022.0,
-   "uj": 3021.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/delphin-hornet-40-31-meret-40-1028771",
-   "regi": 10291.0,
-   "uj": 10290.0
-  },
-  {
-   "nev": "Delphin HORNET 40 / 3+1 - méret. 40",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=1028771",
-   "regi": 10291.0,
-   "uj": 10290.0
-  },
-  {
-   "nev": "Kezdőlap",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/delphin-hornet-60-31-meret-60-1028777",
-   "regi": 11002.0,
-   "uj": 11001.0
-  },
-  {
-   "nev": "Delphin HORNET 60 / 3+1 - méret. 60",
-   "bolt": "Fishing Outlet",
-   "valtozat": null,
-   "url": "https://www.fishingoutlet.hu/index.php?route=product/quickview&product_id=1028777",
-   "regi": 11002.0,
-   "uj": 11001.0
-  },
-  {
-   "nev": "Daiwa Triforce Target Feeder 3,6m 120g feeder bot",
+   "nev": "NEVIS Motive Carp 6000 4+1cs",
    "bolt": "Fishingland",
    "valtozat": null,
-   "url": "https://www.fishingland.hu/Daiwa-Triforce-Target-Feeder-36m-120g-feeder-bot",
-   "regi": 18990.0,
-   "uj": 17590.0
+   "url": "https://www.fishingland.hu/Motive-Carp-6000-4-1cs",
+   "regi": 18790.0,
+   "uj": 17990.0
   },
   {
-   "nev": "Daiwa Triforce Target Feeder 3,9m 150g feeder bot",
+   "nev": "CARP ACADEMY Grizzly Spod 8000 4+1cs",
    "bolt": "Fishingland",
    "valtozat": null,
-   "url": "https://www.fishingland.hu/Daiwa-Triforce-Target-Feeder-39m-150g-feeder-bot",
-   "regi": 21890.0,
-   "uj": 17790.0
+   "url": "https://www.fishingland.hu/Grizzly-Spod-8000-4-1cs",
+   "regi": 20790.0,
+   "uj": 18890.0
   },
   {
-   "nev": "DAIWA Ninja X Feeder 3.90m 220g Feeder bot",
+   "nev": "Fox EOS FD 14K - távdobó orsó",
    "bolt": "Fishingland",
    "valtozat": null,
-   "url": "https://www.fishingland.hu/DAIWA-Ninja-X-Feeder-3-90m-220g-Feeder-bot",
-   "regi": 37592.0,
-   "uj": 38392.0
+   "url": "https://www.fishingland.hu/EOS-FD-14K",
+   "regi": 34632.0,
+   "uj": 37990.0
   },
   {
-   "nev": "Daiwa Ninja X Feeder 360cm 80g 3+3r feeder bot",
+   "nev": "Fox EOS FD 12K - távdobó orsó",
    "bolt": "Fishingland",
    "valtozat": null,
-   "url": "https://www.fishingland.hu/Daiwa-Ninja-X-Feeder-360cm-80g-3-3r-feeder-bot",
-   "regi": 36632.0,
-   "uj": 29592.0
+   "url": "https://www.fishingland.hu/EOS-FD-12K",
+   "regi": 39090.0,
+   "uj": 37690.0
   },
   {
-   "nev": "Daiwa Ninja X Feeder 360cm 150g 3+3r feeder bot",
+   "nev": "DAM QUICK NANOFLEX LC 10000FD",
    "bolt": "Fishingland",
    "valtozat": null,
-   "url": "https://www.fishingland.hu/Daiwa-Ninja-X-Feeder-360cm-150g-3-3r-feeder-bot",
-   "regi": 32790.0,
-   "uj": 28990.0
+   "url": "https://www.fishingland.hu/DAM-QUICK-NANOFLEX-LC-10000FD",
+   "regi": 25890.0,
+   "uj": 24990.0
   },
   {
-   "nev": "Daiwa Ninja X Feeder 330cm 120g 3+3r feeder bot",
-   "bolt": "Fishingland",
-   "valtozat": null,
-   "url": "https://www.fishingland.hu/Daiwa-Ninja-X-Feeder-330cm-120g-3-3r-feeder-bot",
-   "regi": 39192.0,
-   "uj": 28392.0
-  },
-  {
-   "nev": "Daiwa Ninja X Feeder 360cm 220g 3+3r feeder bot",
-   "bolt": "Fishingland",
-   "valtozat": null,
-   "url": "https://www.fishingland.hu/Daiwa-Ninja-X-Feeder-360cm-220g-3-3r-feeder-bot",
-   "regi": 38872.0,
-   "uj": 35592.0
-  },
-  {
-   "nev": "PENN TIDAL 8000 Longcast Távdobó Orsó",
-   "bolt": "Fishingland",
-   "valtozat": null,
-   "url": "https://www.fishingland.hu/PENN-TIDAL-8000-Longcast-Tavdobo-Orso",
-   "regi": 51337.0,
-   "uj": 56390.0
-  },
-  {
-   "nev": "Daiwa Whisker 45 Scw QD-OT távdobó orsó",
-   "bolt": "Fishingland",
-   "valtozat": null,
-   "url": "https://www.fishingland.hu/Daiwa-Whisker-45-Scw-QD-OT-tavdobo-orso",
-   "regi": 79990.0,
-   "uj": 82890.0
-  },
-  {
-   "nev": "Reiva Flash Shad Gumihal 10cm",
+   "nev": "Gunki Round Pike Long-S Neutra Jigfej",
    "bolt": "Megapeca",
    "valtozat": null,
    "url": "https://megapeca.hu/uj-termekeink",
-   "regi": 15990.0,
-   "uj": 899.0
+   "regi": 899.0,
+   "uj": 999.0
   }
  ]
 }
